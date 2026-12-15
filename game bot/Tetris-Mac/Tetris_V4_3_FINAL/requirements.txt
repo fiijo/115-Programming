@@ -1,0 +1,6 @@
+# macOS arm64 / Conda iem_python / Python 3.13.18
+# V4.3 正式指令使用的套件版本
+Pillow==13.0.0
+pyobjc-core==13.0
+pyobjc-framework-Cocoa==13.0
+pyobjc-framework-Quartz==13.0
